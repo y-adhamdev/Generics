@@ -1,5 +1,4 @@
-﻿
-class Book : IEntity
+﻿class Book : IEntity
 {
     public int Id { get; }
     public string Title { get; }
