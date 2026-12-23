@@ -1,8 +1,8 @@
 ﻿class Inventory<T>
 {
     private readonly List<T>_items = [];
-    public int Count => _items.Count();
-    public bool IsEmpty => _items.Count == 0? true: false;
+    public int Count => _items.Count;
+    public bool IsEmpty => _items.Count == 0;
 
     public void Add(T item)
     {
@@ -14,40 +14,16 @@
         _items.Add(item);
     }
 
-    public bool Remove(T item)
-    {
-        if (_items.Contains(item))
-        {
-            _items.Remove(item);
-            return true;
-        }
-        return false;
-    }
+    public bool Remove(T item) => _items.Remove(item);
 
-    public bool Contains(T item)
-    {
-        return _items.Contains(item);
-    }
+    public bool Contains(T item) => _items.Contains(item);
 
-    public T GetByIndex(int index)
-    {
-        if(index >= 0 && index < _items.Count)
-        {
-            return _items[index];
-        }
-        throw new ArgumentOutOfRangeException(nameof(index),"Index ouf of range!");
-    }
+    public T GetByIndex(int index) => _items[index];
 
-    public List<T> GetAll()
-    {
-        List<T> copy = [.. _items];
-        return copy;
-    }
+    public List<T> GetAll() => [.. _items];
 
-    public void Clear()
-    {
-        _items.Clear();
-    }
+    public void Clear() => _items.Clear();
+
     public void DisplayAll()
     {
         foreach(T item in _items)
