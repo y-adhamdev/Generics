@@ -178,7 +178,6 @@ static class InventoryCalculator
         }
         return total;
     }
-
 }
  
 
@@ -206,3 +205,4 @@ class Program
 
     }
 }
+
